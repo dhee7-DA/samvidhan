@@ -69,12 +69,6 @@ export function getStudyActivitySnapshot(): StudyActivitySnapshot {
   const now = new Date();
   const todayKey = toDateKey(now);
 
-  // Ensure today has at least 1 minute once the user opens the workbench
-  if (!records[todayKey]) {
-    records[todayKey] = { date: todayKey, minutes: 4, itemsReviewed: 1 };
-    writeRecords(records);
-  }
-
   // Pull existing progress signals so returning learners see realistic baseline activity
   let bootcampSolved = 0;
   try {
@@ -116,7 +110,7 @@ export function getStudyActivitySnapshot(): StudyActivitySnapshot {
       if (records[key]) {
         mins = records[key].minutes + (isToday ? todayBonus : 0);
       } else if (isToday) {
-        mins = (todayRec?.minutes || 5) + todayBonus;
+        mins = (todayRec?.minutes || 0) + todayBonus;
       } else if (bootcampSolved > 0 && i >= Math.max(1, dayOfMonth - 5)) {
         // Lightly reflect recent bootcamp activity on prior days if no granular daily log existed yet
         mins = 12 + ((i * 7) % 24);
@@ -149,7 +143,7 @@ export function getStudyActivitySnapshot(): StudyActivitySnapshot {
     d.setDate(now.getDate() + offset);
     const key = toDateKey(d);
     const isToday = offset === 0;
-    const mins = records[key]?.minutes ?? (isToday ? 5 + todayBonus : 0);
+    const mins = records[key]?.minutes ?? (isToday ? todayBonus : 0);
     return {
       label: weekdayLabels[d.getDay()],
       minutes: mins + (isToday && records[key] ? todayBonus : 0),
@@ -158,12 +152,12 @@ export function getStudyActivitySnapshot(): StudyActivitySnapshot {
   });
 
   // Day bars (morning -> night focus blocks)
-  const todayTotal = monthBars.find((b) => b.isToday)?.minutes || 10;
+  const todayTotal = monthBars.find((b) => b.isToday)?.minutes || 0;
   const dayBars = [
     { label: 'Morning', minutes: Math.round(todayTotal * 0.35) },
     { label: 'Midday', minutes: Math.round(todayTotal * 0.2) },
     { label: 'Evening', minutes: Math.round(todayTotal * 0.3) },
-    { label: 'Night', minutes: Math.max(2, Math.round(todayTotal * 0.15)), isToday: true },
+    { label: 'Night', minutes: Math.round(todayTotal * 0.15), isToday: true },
   ];
 
   // Calculate consecutive streak ending today
@@ -178,7 +172,7 @@ export function getStudyActivitySnapshot(): StudyActivitySnapshot {
   const avgDailyMinutes = activeDays.length > 0 ? Math.round(totalMinutes / activeDays.length) : 0;
 
   return {
-    streakDays: Math.max(1, streakDays),
+    streakDays,
     totalMinutes,
     avgDailyMinutes,
     monthLabel,

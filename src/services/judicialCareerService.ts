@@ -284,7 +284,7 @@ const DEFAULT_PROFILE: PlayerCareerProfile = {
   tileMatcherBestTimeSec: 0,
   tileMatcherTotalGames: 0,
   unlockedBadgeIds: [],
-  streakDays: 1,
+  streakDays: 0,
   lastActiveDate: new Date().toISOString().slice(0, 10)
 };
 
