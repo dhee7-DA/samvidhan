@@ -8,12 +8,12 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-11-28 21:01:33 (+05:30) |
+| **Last Log Sync** | 2026-11-29 03:11:48 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/samvidhan.git |
-| **Branch / HEAD** | `main` @ `4922dd0` (2026-11-28T15:21:31+05:30) |
-| **Total Commits** | 151 |
-| **Total Files Indexed** | 401 (401 tracked, 0 new untracked) |
-| **Working Tree** | 7 pending change(s) |
+| **Branch / HEAD** | `main` @ `b1c3ef9` (2026-11-28T21:01:54+05:30) |
+| **Total Commits** | 152 |
+| **Total Files Indexed** | 398 (398 tracked, 0 new untracked) |
+| **Working Tree** | 5 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
 
 ---
@@ -21,6 +21,16 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-11-29 03:11:48 (+05:30)] Add Bitcount Single, Patrick Hand, and Alata fonts (6 fonts total) (DONE)
+- **Details:** Added Google Fonts import in index.html, extended FontMode in constitution.ts, added [data-font] CSS variables in index.css, and added live font previews in ThemeSelector.tsx; verified npm run build.
+- **Files Touched (4):** `M index.html`, `M src/components/Layout/ThemeSelector.tsx`, `M src/index.css`, `M src/types/constitution.ts`
+- **Git HEAD:** `main` @ `b1c3ef9`
+
+### [2026-11-29 03:03:40 (+05:30)] Add 6 new dark and light mono themes (12 presets total) (DONE)
+- **Details:** Added Mono Amber, Mono Violet, Mono Cobalt (Dark) and Mono Slate, Mono Sage, Mono Rose (Light) in index.css, constitution.ts, and ThemeSelector.tsx with scrollable preset list and light-mode surface/grid rules; verified npm run build.
+- **Files Touched (3):** `M src/components/Layout/ThemeSelector.tsx`, `M src/index.css`, `M src/types/constitution.ts`
+- **Git HEAD:** `main` @ `b1c3ef9`
 
 ### [2026-11-28 21:01:33 (+05:30)] Pre-deploy audit: zero out initial user stats & remove orphaned Three.js files (DONE)
 - **Details:** Zeroed initial studyActivityService & judicialCareerService defaults so new users start at 0m/0d streak, updated Focus Timer badge to '8 Rhythms', removed unused vendor-three chunk and orphaned ThreeBurningCandle/ThreeSandHourglass/FloatingFocusCandle files; verified npm run build + npm run test:smoke (5 split-screen + 35 desktop routes, 0 errors).
@@ -524,7 +534,7 @@
 ## Complete File Inventory
 
 <!-- AUTO:FILES:START -->
-> Indexed **401** project files across **37** directories (excluding `node_modules/`, `dist/`, `.git/`).
+> Indexed **398** project files across **37** directories (excluding `node_modules/`, `dist/`, `.git/`).
 
 ### `(root)` (12 files)
 
@@ -533,15 +543,15 @@
 | `.gitignore` | 287 B | 26 | `3fcf3c8` (2026-11-14) |
 | `.oxlintrc.json` | 253 B | 9 | `3c486dd` (2026-11-13) |
 | `AGENTS.md` | 1.4 KB | 19 | `7da595c` (2026-11-18) |
-| `index.html` | 1.5 KB | 22 | `ea3d899` (2026-11-16) |
+| `index.html` | 1.7 KB | 23 | `ea3d899` (2026-11-16) |
 | `package-lock.json` | 79.6 KB | 2432 | `14299dd` (2026-11-28) |
 | `package.json` | 904 B | 36 | `14299dd` (2026-11-28) |
-| `PROJECT_LOG.md` | 131.7 KB | 1272 | `4922dd0` (2026-11-28) |
+| `PROJECT_LOG.md` | 133.0 KB | 1281 | `b1c3ef9` (2026-11-28) |
 | `README.md` | 10.3 KB | 128 | `fda46bc` (2026-11-28) |
 | `tsconfig.app.json` | 683 B | 27 | `3c486dd` (2026-11-13) |
 | `tsconfig.json` | 126 B | 8 | `3c486dd` (2026-11-13) |
 | `tsconfig.node.json` | 581 B | 24 | `3c486dd` (2026-11-13) |
-| `vite.config.ts` | 1.9 KB | 72 | `14299dd` (2026-11-28) |
+| `vite.config.ts` | 1.9 KB | 72 | `b1c3ef9` (2026-11-28) |
 
 ### `public` (4 files)
 
@@ -618,7 +628,7 @@
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
 | `src/App.tsx` | 12.8 KB | 268 | `8db2378` (2026-11-28) |
-| `src/index.css` | 16.2 KB | 620 | `c7444b5` (2026-11-28) |
+| `src/index.css` | 24.8 KB | 905 | `c7444b5` (2026-11-28) |
 | `src/main.tsx` | 570 B | 20 | `ea3d899` (2026-11-16) |
 
 ### `src/assets` (3 files)
@@ -655,7 +665,7 @@
 | `src/components/Layout/Header.tsx` | 7.9 KB | 145 | `8db2378` (2026-11-28) |
 | `src/components/Layout/HeaderFocusPopover.tsx` | 9.7 KB | 240 | `8db2378` (2026-11-28) |
 | `src/components/Layout/Sidebar.tsx` | 17.2 KB | 352 | `8a3a645` (2026-11-26) |
-| `src/components/Layout/ThemeSelector.tsx` | 11.4 KB | 266 | `8a3a645` (2026-11-26) |
+| `src/components/Layout/ThemeSelector.tsx` | 13.6 KB | 327 | `8a3a645` (2026-11-26) |
 
 ### `src/components/VectorDiagrams` (28 files)
 
@@ -813,7 +823,7 @@
 | `src/data/majoritiesData.ts` | 22.6 KB | 375 | `3d89178` (2026-11-22) |
 | `src/data/mootCourtData.ts` | 18.6 KB | 364 | `1f02703` (2026-11-22) |
 | `src/data/moreArticleExamIntelData.ts` | 74.7 KB | 1109 | `3d89178` (2026-11-22) |
-| `src/data/navigationData.tsx` | 6.9 KB | 104 | `14299dd` (2026-11-28) |
+| `src/data/navigationData.tsx` | 6.9 KB | 104 | `b1c3ef9` (2026-11-28) |
 | `src/data/negativeMarkingSimulatorData.ts` | 50.3 KB | 830 | `3d89178` (2026-11-22) |
 | `src/data/part10TribalData.ts` | 7.7 KB | 86 | `4fb3dbf` (2026-11-14) |
 | `src/data/part11FederalData.ts` | 27.7 KB | 353 | `eae5768` (2026-11-13) |
@@ -1093,19 +1103,19 @@
 | `src/services/dictionaryService.ts` | 6.4 KB | 196 | `b351247` (2026-11-15) |
 | `src/services/flashcardPinStore.ts` | 2.8 KB | 87 | `3ce9f3d` (2026-11-18) |
 | `src/services/flashcardService.ts` | 91.0 KB | 2180 | `3ce9f3d` (2026-11-18) |
-| `src/services/judicialCareerService.ts` | 20.2 KB | 683 | `9d5f7c9` (2026-11-25) |
+| `src/services/judicialCareerService.ts` | 20.2 KB | 683 | `b1c3ef9` (2026-11-28) |
 | `src/services/mistakesService.ts` | 2.7 KB | 109 | `a058cc1` (2026-11-16) |
 | `src/services/progressVaultService.ts` | 7.9 KB | 275 | `f697564` (2026-11-26) |
 | `src/services/readinessIndexService.ts` | 97.2 KB | 1848 | `d52bceb` (2026-11-26) |
 | `src/services/speechService.ts` | 2.7 KB | 107 | `ea3d899` (2026-11-16) |
-| `src/services/studyActivityService.ts` | 5.7 KB | 185 | `78d0908` (2026-11-27) |
+| `src/services/studyActivityService.ts` | 5.7 KB | 185 | `b1c3ef9` (2026-11-28) |
 | `src/services/tileMatcherGameService.ts` | 51.7 KB | 1375 | `fc1ea4c` (2026-11-16) |
 
 ### `src/types` (3 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/types/constitution.ts` | 2.7 KB | 112 | `c4ae501` (2026-11-17) |
+| `src/types/constitution.ts` | 2.8 KB | 130 | `c4ae501` (2026-11-17) |
 | `src/types/dictionary.ts` | 341 B | 11 | `650124e` (2026-11-14) |
 | `src/types/mainsQuestionTypes.ts` | 3.0 KB | 100 | `4594a72` (2026-11-22) |
 
@@ -1116,10 +1126,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**151** commits, newest first).
+> Complete git history (**152** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 152 | 2026-11-28 | `b1c3ef9` | 8 | chore: pre-deploy audit - zero out starter stats and remove orphaned files |
 | 151 | 2026-11-28 | `4922dd0` | 5 | feat: add 5 tactile UI micro-animations across Articles, Vault, and Mistakes |
 | 150 | 2026-11-28 | `8db2378` | 4 | feat: add hover HeaderFocusPopover and remove redundant corner widget |
 | 149 | 2026-11-28 | `c7444b5` | 7 | feat: replace 3D candle/hourglass with 8-rhythm 7x7 Dot-Matrix Focus Studio & pills |

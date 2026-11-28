@@ -1,5 +1,23 @@
-export type ThemeMode = 'monochrome' | 'ink' | 'carbon' | 'paper' | 'chalk' | 'pink';
-export type FontMode = 'geist' | 'geist-mono' | 'jetbrains';
+export type ThemeMode =
+  | 'monochrome'
+  | 'ink'
+  | 'carbon'
+  | 'pink'
+  | 'amber'
+  | 'violet'
+  | 'cobalt'
+  | 'paper'
+  | 'chalk'
+  | 'sage'
+  | 'rose'
+  | 'slate';
+export type FontMode =
+  | 'geist'
+  | 'geist-mono'
+  | 'jetbrains'
+  | 'bitcount-single'
+  | 'patrick-hand'
+  | 'alata';
 
 export interface ConstitutionalClause {
   clause: string;

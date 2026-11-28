@@ -16,7 +16,7 @@ const THEMES: { id: ThemeMode; name: string; icon: React.ReactNode; desc: string
   },
   {
     id: 'ink',
-    name: 'Ink (Cyan)',
+    name: 'Mono Cyan',
     icon: <Sparkles className="w-3.5 h-3.5" />,
     desc: 'Pitch dark black & vivid electric cyan',
     sampleColor: '#00f0ff',
@@ -32,15 +32,47 @@ const THEMES: { id: ThemeMode; name: string; icon: React.ReactNode; desc: string
   },
   {
     id: 'carbon',
-    name: 'Carbon',
+    name: 'Mono Emerald',
     icon: <Palette className="w-3.5 h-3.5" />,
     desc: 'Technical anthracite & emerald phosphor',
     sampleColor: '#10b981',
     mode: 'Dark'
   },
   {
+    id: 'amber',
+    name: 'Mono Amber',
+    icon: <Sparkles className="w-3.5 h-3.5" />,
+    desc: 'Deep espresso dark & warm amber gold',
+    sampleColor: '#f59e0b',
+    mode: 'Dark'
+  },
+  {
+    id: 'violet',
+    name: 'Mono Violet',
+    icon: <Sparkles className="w-3.5 h-3.5" />,
+    desc: 'Midnight obsidian & electric violet',
+    sampleColor: '#a855f7',
+    mode: 'Dark'
+  },
+  {
+    id: 'cobalt',
+    name: 'Mono Cobalt',
+    icon: <Moon className="w-3.5 h-3.5" />,
+    desc: 'Deep navy-slate & crisp cobalt blue',
+    sampleColor: '#3b82f6',
+    mode: 'Dark'
+  },
+  {
+    id: 'slate',
+    name: 'Mono Slate',
+    icon: <Sun className="w-3.5 h-3.5" />,
+    desc: 'Pure light newsprint & stark charcoal',
+    sampleColor: '#18181b',
+    mode: 'Light'
+  },
+  {
     id: 'paper',
-    name: 'Paper',
+    name: 'Mono Crimson',
     icon: <Feather className="w-3.5 h-3.5" />,
     desc: 'Warm archival parchment & rubric crimson',
     sampleColor: '#991b1b',
@@ -48,18 +80,37 @@ const THEMES: { id: ThemeMode; name: string; icon: React.ReactNode; desc: string
   },
   {
     id: 'chalk',
-    name: 'Chalk',
+    name: 'Mono Indigo',
     icon: <Sun className="w-3.5 h-3.5" />,
     desc: 'Architectural studio white & royal indigo',
     sampleColor: '#4f46e5',
     mode: 'Light'
+  },
+  {
+    id: 'sage',
+    name: 'Mono Sage',
+    icon: <Feather className="w-3.5 h-3.5" />,
+    desc: 'Botanical alabaster & forest emerald',
+    sampleColor: '#047857',
+    mode: 'Light'
+  },
+  {
+    id: 'rose',
+    name: 'Mono Rose',
+    icon: <Sun className="w-3.5 h-3.5" />,
+    desc: 'Crisp porcelain white & berry rose',
+    sampleColor: '#be185d',
+    mode: 'Light'
   }
 ];
 
-const FONTS: { id: FontMode; label: string; sample: string; desc: string }[] = [
-  { id: 'geist', label: 'Geist Sans', sample: 'Aa', desc: 'Modern geometric editorial typeface' },
-  { id: 'geist-mono', label: 'Geist Mono', sample: '01', desc: 'Technical high-density legal tabular mono' },
-  { id: 'jetbrains', label: 'JetBrains', sample: 'fn', desc: 'Crisp developer monospace with ligatures' }
+const FONTS: { id: FontMode; label: string; sample: string; desc: string; fontFamily: string }[] = [
+  { id: 'geist', label: 'Geist Sans', sample: 'Aa', desc: 'Modern geometric editorial typeface', fontFamily: "'Geist', sans-serif" },
+  { id: 'geist-mono', label: 'Geist Mono', sample: '01', desc: 'Technical high-density legal tabular mono', fontFamily: "'Geist Mono', monospace" },
+  { id: 'jetbrains', label: 'JetBrains', sample: 'fn', desc: 'Crisp developer monospace with ligatures', fontFamily: "'JetBrains Mono', monospace" },
+  { id: 'bitcount-single', label: 'Bitcount Single', sample: '8b', desc: 'Retro pixel-matrix variable display font', fontFamily: "'Bitcount Single', monospace" },
+  { id: 'patrick-hand', label: 'Patrick Hand', sample: 'Ab', desc: 'Warm handwritten notebook study script', fontFamily: "'Patrick Hand', cursive" },
+  { id: 'alata', label: 'Alata', sample: 'Al', desc: 'Clean geometric humanist display sans', fontFamily: "'Alata', sans-serif" }
 ];
 
 export const ThemeSelector: React.FC = () => {
@@ -169,8 +220,9 @@ export const ThemeSelector: React.FC = () => {
             <div className="flex flex-col gap-1">
               <div className="flex items-center justify-between px-1 pb-1 text-[10px] font-mono text-[var(--text-muted)] uppercase tracking-wider">
                 <span>Color Atmosphere</span>
-                <span>6 Presets</span>
+                <span>{THEMES.length} Presets</span>
               </div>
+              <div className="flex flex-col gap-1 max-h-[380px] overflow-y-auto pr-0.5">
               {THEMES.map((t) => {
                 const isActive = theme === t.id;
                 return (
@@ -211,6 +263,7 @@ export const ThemeSelector: React.FC = () => {
                   </button>
                 );
               })}
+              </div>
             </div>
           )}
 
@@ -219,8 +272,9 @@ export const ThemeSelector: React.FC = () => {
             <div className="flex flex-col gap-1.5">
               <div className="flex items-center justify-between px-1 pb-1 text-[10px] font-mono text-[var(--text-muted)] uppercase tracking-wider">
                 <span>Display Typeface</span>
-                <span>3 Fonts</span>
+                <span>{FONTS.length} Fonts</span>
               </div>
+              <div className="flex flex-col gap-1.5 max-h-[380px] overflow-y-auto pr-0.5">
               {FONTS.map((f) => {
                 const isActive = font === f.id;
                 return (
@@ -236,11 +290,17 @@ export const ThemeSelector: React.FC = () => {
                     }`}
                   >
                     <div className="flex items-center gap-2.5 min-w-0">
-                      <span className="w-8 h-8 rounded-lg bg-[var(--bg-base)] border border-[var(--border-subtle)] flex items-center justify-center text-xs font-bold text-[var(--accent)] shrink-0 font-mono">
+                      <span
+                        className="w-8 h-8 rounded-lg bg-[var(--bg-base)] border border-[var(--border-subtle)] flex items-center justify-center text-xs font-bold text-[var(--accent)] shrink-0"
+                        style={{ fontFamily: f.fontFamily }}
+                      >
                         {f.sample}
                       </span>
                       <div className="min-w-0">
-                        <span className="text-xs font-bold text-[var(--text-primary)] font-mono block">
+                        <span
+                          className="text-xs font-bold text-[var(--text-primary)] block"
+                          style={{ fontFamily: f.fontFamily }}
+                        >
                           {f.label}
                         </span>
                         <p className="text-[10px] text-[var(--text-muted)] line-clamp-1 mt-0.5">
@@ -255,6 +315,7 @@ export const ThemeSelector: React.FC = () => {
                   </button>
                 );
               })}
+              </div>
             </div>
           )}
           </motion.div>
