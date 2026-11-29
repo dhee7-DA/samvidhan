@@ -8,12 +8,12 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-11-29 13:46:24 (+05:30) |
+| **Last Log Sync** | 2026-11-29 14:55:29 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/samvidhan.git |
-| **Branch / HEAD** | `main` @ `6bc64ad` (2026-11-29T13:13:01+05:30) |
-| **Total Commits** | 154 |
-| **Total Files Indexed** | 398 (398 tracked, 0 new untracked) |
-| **Working Tree** | 4 pending change(s) |
+| **Branch / HEAD** | `main` @ `9f98ad9` (2026-11-29T13:46:55+05:30) |
+| **Total Commits** | 155 |
+| **Total Files Indexed** | 399 (398 tracked, 1 new untracked) |
+| **Working Tree** | 1 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
 
 ---
@@ -21,6 +21,11 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-11-29 14:55:29 (+05:30)] Add wrangler.jsonc for Cloudflare Workers static asset deployment (DONE)
+- **Details:** Added wrangler.jsonc pointing assets.directory to ./dist with single-page-application fallback so Cloudflare Workers deploys directly after npm run build.
+- **Files Touched (1):** `?? wrangler.jsonc`
+- **Git HEAD:** `main` @ `9f98ad9`
 
 ### [2026-11-29 13:46:24 (+05:30)] Ensure fresh visitors start at 0% CRI in readinessIndexService (DONE)
 - **Details:** Removed baseline 15+3 points for untouched parts in computeConstitutionalReadinessReport so new visitors start at 0% CRI across all 25 parts; verified 0% CRI, 0m study time, 0 saved articles, and 0-day streak in fresh Playwright browser plus npm run build.
@@ -549,9 +554,9 @@
 ## Complete File Inventory
 
 <!-- AUTO:FILES:START -->
-> Indexed **398** project files across **37** directories (excluding `node_modules/`, `dist/`, `.git/`).
+> Indexed **399** project files across **37** directories (excluding `node_modules/`, `dist/`, `.git/`).
 
-### `(root)` (12 files)
+### `(root)` (13 files)
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
@@ -561,12 +566,13 @@
 | `index.html` | 1.7 KB | 23 | `102e41a` (2026-11-29) |
 | `package-lock.json` | 79.6 KB | 2432 | `14299dd` (2026-11-28) |
 | `package.json` | 904 B | 36 | `14299dd` (2026-11-28) |
-| `PROJECT_LOG.md` | 135.0 KB | 1298 | `6bc64ad` (2026-11-29) |
+| `PROJECT_LOG.md` | 135.6 KB | 1303 | `9f98ad9` (2026-11-29) |
 | `README.md` | 10.3 KB | 128 | `fda46bc` (2026-11-28) |
 | `tsconfig.app.json` | 683 B | 27 | `3c486dd` (2026-11-13) |
 | `tsconfig.json` | 126 B | 8 | `3c486dd` (2026-11-13) |
 | `tsconfig.node.json` | 581 B | 24 | `3c486dd` (2026-11-13) |
 | `vite.config.ts` | 1.9 KB | 72 | `b1c3ef9` (2026-11-28) |
+| `wrangler.jsonc` | 162 B | — | new (uncommitted) |
 
 ### `public` (4 files)
 
@@ -662,7 +668,7 @@
 | `src/components/Common/AnswerEvaluationCard.tsx` | 12.9 KB | 298 | `5bbabe8` (2026-11-19) |
 | `src/components/Common/ChapterComprehensionLab.tsx` | 24.7 KB | 596 | `7bbd76a` (2026-11-27) |
 | `src/components/Common/ConstitutionalWatermark.tsx` | 7.2 KB | 152 | `f697564` (2026-11-26) |
-| `src/components/Common/DailyConstitutionalWorkout.tsx` | 25.7 KB | 535 | `6bc64ad` (2026-11-29) |
+| `src/components/Common/DailyConstitutionalWorkout.tsx` | 25.7 KB | 535 | `9f98ad9` (2026-11-29) |
 | `src/components/Common/DotMatrixPulse.tsx` | 8.4 KB | 259 | `c7444b5` (2026-11-28) |
 | `src/components/Common/EditorialMotionCards.tsx` | 17.1 KB | 463 | `6bc64ad` (2026-11-29) |
 | `src/components/Common/GlobalDictionaryModal.tsx` | 21.8 KB | 474 | `8a3a645` (2026-11-26) |
@@ -791,7 +797,7 @@
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
 | `src/context/FocusTimerContext.tsx` | 6.4 KB | 214 | `c7444b5` (2026-11-28) |
-| `src/context/ThemeContext.tsx` | 7.0 KB | 204 | `ec161ca` (2026-11-25) |
+| `src/context/ThemeContext.tsx` | 7.0 KB | 204 | `9f98ad9` (2026-11-29) |
 
 ### `src/data` (82 files)
 
@@ -1121,7 +1127,7 @@
 | `src/services/judicialCareerService.ts` | 20.2 KB | 683 | `b1c3ef9` (2026-11-28) |
 | `src/services/mistakesService.ts` | 2.7 KB | 109 | `a058cc1` (2026-11-16) |
 | `src/services/progressVaultService.ts` | 7.9 KB | 275 | `f697564` (2026-11-26) |
-| `src/services/readinessIndexService.ts` | 97.4 KB | 1858 | `d52bceb` (2026-11-26) |
+| `src/services/readinessIndexService.ts` | 97.4 KB | 1858 | `9f98ad9` (2026-11-29) |
 | `src/services/speechService.ts` | 2.7 KB | 107 | `ea3d899` (2026-11-16) |
 | `src/services/studyActivityService.ts` | 5.7 KB | 185 | `b1c3ef9` (2026-11-28) |
 | `src/services/tileMatcherGameService.ts` | 51.7 KB | 1375 | `fc1ea4c` (2026-11-16) |
@@ -1141,10 +1147,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**154** commits, newest first).
+> Complete git history (**155** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 155 | 2026-11-29 | `9f98ad9` | 4 | fix: zero out starter bookmarks, workout streak & CRI baseline for fresh visitors |
 | 154 | 2026-11-29 | `6bc64ad` | 5 | fix: mobile 390px layout polish for ThemeSelector, DailyWorkout, StudyTime & PreambleSVG |
 | 153 | 2026-11-29 | `102e41a` | 5 | feat: add 6 dark/light mono themes and Bitcount Single, Patrick Hand, Alata fonts |
 | 152 | 2026-11-28 | `b1c3ef9` | 8 | chore: pre-deploy audit - zero out starter stats and remove orphaned files |
