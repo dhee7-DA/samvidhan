@@ -122,9 +122,9 @@ export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ childre
   const [bookmarkedArticles, setBookmarkedArticles] = useState<string[]>(() => {
     try {
       const saved = localStorage.getItem('samvidhan_bookmarks');
-      return saved ? JSON.parse(saved) : ['Art 21', 'Art 32', 'Art 368'];
+      return saved ? JSON.parse(saved) : [];
     } catch {
-      return ['Art 21', 'Art 32', 'Art 368'];
+      return [];
     }
   });
 

@@ -52,7 +52,7 @@ export const DailyConstitutionalWorkout: React.FC = () => {
 
   useEffect(() => {
     try {
-      const savedStreak = parseInt(localStorage.getItem('samvidhan_workout_streak') || '1', 10);
+      const savedStreak = parseInt(localStorage.getItem('samvidhan_workout_streak') || '0', 10);
       const lastDate = localStorage.getItem('samvidhan_workout_last_date') || '';
       
       setStreak(savedStreak);

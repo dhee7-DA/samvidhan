@@ -8,10 +8,10 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-11-29 13:05:42 (+05:30) |
+| **Last Log Sync** | 2026-11-29 13:46:24 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/samvidhan.git |
-| **Branch / HEAD** | `main` @ `102e41a` (2026-11-29T03:12:49+05:30) |
-| **Total Commits** | 153 |
+| **Branch / HEAD** | `main` @ `6bc64ad` (2026-11-29T13:13:01+05:30) |
+| **Total Commits** | 154 |
 | **Total Files Indexed** | 398 (398 tracked, 0 new untracked) |
 | **Working Tree** | 4 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
@@ -21,6 +21,16 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-11-29 13:46:24 (+05:30)] Ensure fresh visitors start at 0% CRI in readinessIndexService (DONE)
+- **Details:** Removed baseline 15+3 points for untouched parts in computeConstitutionalReadinessReport so new visitors start at 0% CRI across all 25 parts; verified 0% CRI, 0m study time, 0 saved articles, and 0-day streak in fresh Playwright browser plus npm run build.
+- **Files Touched (3):** `M src/components/Common/DailyConstitutionalWorkout.tsx`, `M src/context/ThemeContext.tsx`, `M src/services/readinessIndexService.ts`
+- **Git HEAD:** `main` @ `6bc64ad`
+
+### [2026-11-29 13:39:48 (+05:30)] Zero out remaining starter bookmarks and workout streak for fresh visitors (DONE)
+- **Details:** Cleared default ['Art 21', 'Art 32', 'Art 368'] bookmarks in ThemeContext.tsx and default 1-day workout streak in DailyConstitutionalWorkout.tsx so every new visitor starts at 0; verified npm run build and clean-storage browser check.
+- **Files Touched (2):** `M src/components/Common/DailyConstitutionalWorkout.tsx`, `M src/context/ThemeContext.tsx`
+- **Git HEAD:** `main` @ `6bc64ad`
 
 ### [2026-11-29 13:05:42 (+05:30)] Fix mobile (390px) layout polish across ThemeSelector, DailyWorkout, StudyTime & PreambleSVG (DONE)
 - **Details:** Fixed ThemeSelector left-edge clipping on mobile using fixed inset-x-3 positioning, added flex-wrap gap to DailyConstitutionalWorkout games header and PreambleArchitectureSVG badge, added z-10 pill backing to StudyTelemetryCard avg label, and enabled horizontal scroll on PreambleArchitectureSVG at <640px; verified npm run build and 390x844 mobile browser check.
@@ -551,7 +561,7 @@
 | `index.html` | 1.7 KB | 23 | `102e41a` (2026-11-29) |
 | `package-lock.json` | 79.6 KB | 2432 | `14299dd` (2026-11-28) |
 | `package.json` | 904 B | 36 | `14299dd` (2026-11-28) |
-| `PROJECT_LOG.md` | 133.5 KB | 1286 | `102e41a` (2026-11-29) |
+| `PROJECT_LOG.md` | 135.0 KB | 1298 | `6bc64ad` (2026-11-29) |
 | `README.md` | 10.3 KB | 128 | `fda46bc` (2026-11-28) |
 | `tsconfig.app.json` | 683 B | 27 | `3c486dd` (2026-11-13) |
 | `tsconfig.json` | 126 B | 8 | `3c486dd` (2026-11-13) |
@@ -652,9 +662,9 @@
 | `src/components/Common/AnswerEvaluationCard.tsx` | 12.9 KB | 298 | `5bbabe8` (2026-11-19) |
 | `src/components/Common/ChapterComprehensionLab.tsx` | 24.7 KB | 596 | `7bbd76a` (2026-11-27) |
 | `src/components/Common/ConstitutionalWatermark.tsx` | 7.2 KB | 152 | `f697564` (2026-11-26) |
-| `src/components/Common/DailyConstitutionalWorkout.tsx` | 25.7 KB | 535 | `dbf046c` (2026-11-27) |
+| `src/components/Common/DailyConstitutionalWorkout.tsx` | 25.7 KB | 535 | `6bc64ad` (2026-11-29) |
 | `src/components/Common/DotMatrixPulse.tsx` | 8.4 KB | 259 | `c7444b5` (2026-11-28) |
-| `src/components/Common/EditorialMotionCards.tsx` | 17.1 KB | 463 | `dbf046c` (2026-11-27) |
+| `src/components/Common/EditorialMotionCards.tsx` | 17.1 KB | 463 | `6bc64ad` (2026-11-29) |
 | `src/components/Common/GlobalDictionaryModal.tsx` | 21.8 KB | 474 | `8a3a645` (2026-11-26) |
 | `src/components/Common/MicroInteractions.tsx` | 14.3 KB | 404 | `4922dd0` (2026-11-28) |
 | `src/components/Common/PocketCheatsheetModal.tsx` | 10.8 KB | 224 | `d003041` (2026-11-20) |
@@ -670,7 +680,7 @@
 | `src/components/Layout/Header.tsx` | 7.9 KB | 145 | `8db2378` (2026-11-28) |
 | `src/components/Layout/HeaderFocusPopover.tsx` | 9.7 KB | 240 | `8db2378` (2026-11-28) |
 | `src/components/Layout/Sidebar.tsx` | 17.2 KB | 352 | `8a3a645` (2026-11-26) |
-| `src/components/Layout/ThemeSelector.tsx` | 13.7 KB | 327 | `102e41a` (2026-11-29) |
+| `src/components/Layout/ThemeSelector.tsx` | 13.7 KB | 327 | `6bc64ad` (2026-11-29) |
 
 ### `src/components/VectorDiagrams` (28 files)
 
@@ -695,7 +705,7 @@
 | `src/components/VectorDiagrams/LocalSelfGovernmentSVG.tsx` | 14.9 KB | 275 | `c87eb51` (2026-11-27) |
 | `src/components/VectorDiagrams/MajoritiesThresholdSVG.tsx` | 11.3 KB | 248 | `c87eb51` (2026-11-27) |
 | `src/components/VectorDiagrams/ParliamentaryHouseProceduresSVG.tsx` | 17.4 KB | 269 | `c87eb51` (2026-11-27) |
-| `src/components/VectorDiagrams/PreambleArchitectureSVG.tsx` | 11.0 KB | 256 | `c87eb51` (2026-11-27) |
+| `src/components/VectorDiagrams/PreambleArchitectureSVG.tsx` | 11.0 KB | 256 | `6bc64ad` (2026-11-29) |
 | `src/components/VectorDiagrams/PrecedentLineageSVG.tsx` | 58.0 KB | 1127 | `c87eb51` (2026-11-27) |
 | `src/components/VectorDiagrams/PresidentElectoralImpeachmentSVG.tsx` | 18.0 KB | 330 | `c87eb51` (2026-11-27) |
 | `src/components/VectorDiagrams/ReservationEvolutionSVG.tsx` | 13.5 KB | 233 | `c87eb51` (2026-11-27) |
@@ -1111,7 +1121,7 @@
 | `src/services/judicialCareerService.ts` | 20.2 KB | 683 | `b1c3ef9` (2026-11-28) |
 | `src/services/mistakesService.ts` | 2.7 KB | 109 | `a058cc1` (2026-11-16) |
 | `src/services/progressVaultService.ts` | 7.9 KB | 275 | `f697564` (2026-11-26) |
-| `src/services/readinessIndexService.ts` | 97.2 KB | 1848 | `d52bceb` (2026-11-26) |
+| `src/services/readinessIndexService.ts` | 97.4 KB | 1858 | `d52bceb` (2026-11-26) |
 | `src/services/speechService.ts` | 2.7 KB | 107 | `ea3d899` (2026-11-16) |
 | `src/services/studyActivityService.ts` | 5.7 KB | 185 | `b1c3ef9` (2026-11-28) |
 | `src/services/tileMatcherGameService.ts` | 51.7 KB | 1375 | `fc1ea4c` (2026-11-16) |
@@ -1131,10 +1141,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**153** commits, newest first).
+> Complete git history (**154** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 154 | 2026-11-29 | `6bc64ad` | 5 | fix: mobile 390px layout polish for ThemeSelector, DailyWorkout, StudyTime & PreambleSVG |
 | 153 | 2026-11-29 | `102e41a` | 5 | feat: add 6 dark/light mono themes and Bitcount Single, Patrick Hand, Alata fonts |
 | 152 | 2026-11-28 | `b1c3ef9` | 8 | chore: pre-deploy audit - zero out starter stats and remove orphaned files |
 | 151 | 2026-11-28 | `4922dd0` | 5 | feat: add 5 tactile UI micro-animations across Articles, Vault, and Mistakes |

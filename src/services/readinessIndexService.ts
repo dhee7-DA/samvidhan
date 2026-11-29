@@ -1333,14 +1333,24 @@ export function computeConstitutionalReadinessReport(
 
     // E. Bare Act & Landmark Articles Exploration (up to 10 points)
     const isBookmarked = bookmarkedArticles.some((num) => part.highYieldArticles.some((a) => a.number === String(num)));
-    const bareActComponent = isBookmarked ? 10 : 3;
+    const bareActComponent = isBookmarked ? 10 : 0;
 
     // F. Offline Self-Audit Calibration Bonus (up to 25 points)
     const selfBonus = selfCalibration[part.id] || 0;
 
-    // Baseline calculation: Initial realistic baseline based on foundational relevance
-    const rawReadiness = 15 + mcqComponent + mainsComponent + srsComponent + bareActComponent + mistakesPenalty + selfBonus;
-    const readinessScore = Math.min(100, Math.max(8, Math.round(rawReadiness)));
+    // Zero out readiness for untouched parts so fresh visitors start at 0%
+    const hasActivity =
+      partMcqAttempts > 0 ||
+      partMainsDrafts > 0 ||
+      srsMastered > 0 ||
+      isBookmarked ||
+      partMistakes.length > 0 ||
+      selfBonus > 0;
+
+    const rawReadiness = hasActivity
+      ? 15 + mcqComponent + mainsComponent + srsComponent + bareActComponent + mistakesPenalty + selfBonus
+      : 0;
+    const readinessScore = hasActivity ? Math.min(100, Math.max(8, Math.round(rawReadiness))) : 0;
 
     let tier: 'mastery' | 'moderate' | 'vulnerable' = 'vulnerable';
     if (readinessScore >= 75) tier = 'mastery';
