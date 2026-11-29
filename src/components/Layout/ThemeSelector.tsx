@@ -173,7 +173,7 @@ export const ThemeSelector: React.FC = () => {
             initial="initial"
             animate="animate"
             exit="exit"
-            className="absolute right-0 mt-2 w-80 rounded-2xl bg-[var(--bg-surface-elevated)] border border-[var(--border-strong)] shadow-2xl p-3 z-50 backdrop-blur-xl"
+            className="fixed left-3 right-3 top-16 sm:absolute sm:left-auto sm:right-0 sm:top-auto sm:mt-2 sm:w-80 rounded-2xl bg-[var(--bg-surface-elevated)] border border-[var(--border-strong)] shadow-2xl p-3 z-50 backdrop-blur-xl"
           >
             {/* Header Switcher Tabs */}
             <div className="flex items-center p-1 rounded-xl bg-[var(--bg-base)] border border-[var(--border-subtle)] mb-3 relative">

@@ -197,10 +197,10 @@ export const StudyTelemetryCard: React.FC<StudyTelemetryCardProps> = ({ snapshot
       <div className="relative pt-7 pb-1">
         {/* Dashed Avg Line */}
         <div
-          className="absolute left-0 right-0 border-t border-dashed border-[var(--border-strong)] pointer-events-none flex justify-end"
+          className="absolute left-0 right-0 border-t border-dashed border-[var(--border-strong)] pointer-events-none flex justify-end z-10"
           style={{ bottom: `calc(${avgBottomPct * 0.72}% + 22px)` }}
         >
-          <span className="text-[9px] font-mono text-[var(--text-muted)] bg-[var(--bg-surface)] px-1 -mt-2">
+          <span className="text-[9px] font-mono text-[var(--text-muted)] bg-[var(--bg-surface)] px-1.5 py-0.2 rounded -mt-2.5 shadow-sm">
             avg {avgMins}m
           </span>
         </div>

@@ -47,14 +47,14 @@ export const PreambleArchitectureSVG: React.FC = () => {
   ];
 
   return (
-    <div className="w-full flex flex-col gap-6 p-6 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)]">
+    <div className="w-full flex flex-col gap-6 p-4 sm:p-6 rounded-2xl bg-[var(--bg-surface)] border border-[var(--border-subtle)]">
       {/* Header */}
       <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 pb-4 border-b border-[var(--border-subtle)]">
         <div>
-          <div className="flex items-center gap-2 mb-1">
-            <BookOpen className="w-5 h-5 text-[var(--accent)]" />
-            <h3 className="text-xl font-semibold text-[var(--text-primary)]">The Preamble Architecture</h3>
-            <span className="text-xs px-2 py-0.5 rounded font-mono bg-[var(--badge-bg)] text-[var(--text-secondary)] border border-[var(--badge-border)]">
+          <div className="flex flex-wrap items-center gap-2 mb-1">
+            <BookOpen className="w-5 h-5 text-[var(--accent)] shrink-0" />
+            <h3 className="text-lg sm:text-xl font-semibold text-[var(--text-primary)]">The Preamble Architecture</h3>
+            <span className="text-xs px-2 py-0.5 rounded font-mono bg-[var(--badge-bg)] text-[var(--text-secondary)] border border-[var(--badge-border)] whitespace-nowrap">
               Fountainhead of the Republic
             </span>
           </div>
@@ -73,7 +73,7 @@ export const PreambleArchitectureSVG: React.FC = () => {
       <div className="w-full overflow-x-auto pb-2">
         <svg
           viewBox="0 0 960 220"
-          className="w-full h-auto select-none font-mono"
+          className="w-full min-w-[640px] sm:min-w-0 h-auto select-none font-mono"
         >
           <defs>
             <marker id="arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">

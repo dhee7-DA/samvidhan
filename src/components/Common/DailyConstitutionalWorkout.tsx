@@ -135,7 +135,7 @@ export const DailyConstitutionalWorkout: React.FC = () => {
 
       {/* Quick Daily Concept Games (Trifecta) */}
       <div className="mb-5 p-3.5 rounded-2xl bg-[var(--bg-base)] border border-[var(--border-subtle)] space-y-2.5">
-        <div className="flex items-center justify-between text-[11px] font-mono">
+        <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-[11px] font-mono">
           <span className="font-semibold uppercase tracking-wider text-[var(--text-muted)] flex items-center gap-1.5">
             <Sparkles className="w-3.5 h-3.5 text-[var(--text-muted)]" />
             Quick Daily Concept Games (2–3 mins each)

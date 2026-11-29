@@ -8,12 +8,12 @@
 <!-- AUTO:SNAPSHOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| **Last Log Sync** | 2026-11-29 03:11:48 (+05:30) |
+| **Last Log Sync** | 2026-11-29 13:05:42 (+05:30) |
 | **Repository** | https://github.com/dhee7-DA/samvidhan.git |
-| **Branch / HEAD** | `main` @ `b1c3ef9` (2026-11-28T21:01:54+05:30) |
-| **Total Commits** | 152 |
+| **Branch / HEAD** | `main` @ `102e41a` (2026-11-29T03:12:49+05:30) |
+| **Total Commits** | 153 |
 | **Total Files Indexed** | 398 (398 tracked, 0 new untracked) |
-| **Working Tree** | 5 pending change(s) |
+| **Working Tree** | 4 pending change(s) |
 <!-- AUTO:SNAPSHOT:END -->
 
 ---
@@ -21,6 +21,11 @@
 ## Step-by-Step Activity Log
 
 <!-- AUTO:STEPS:START -->
+
+### [2026-11-29 13:05:42 (+05:30)] Fix mobile (390px) layout polish across ThemeSelector, DailyWorkout, StudyTime & PreambleSVG (DONE)
+- **Details:** Fixed ThemeSelector left-edge clipping on mobile using fixed inset-x-3 positioning, added flex-wrap gap to DailyConstitutionalWorkout games header and PreambleArchitectureSVG badge, added z-10 pill backing to StudyTelemetryCard avg label, and enabled horizontal scroll on PreambleArchitectureSVG at <640px; verified npm run build and 390x844 mobile browser check.
+- **Files Touched (4):** `M src/components/Common/DailyConstitutionalWorkout.tsx`, `M src/components/Common/EditorialMotionCards.tsx`, `M src/components/Layout/ThemeSelector.tsx`, `M src/components/VectorDiagrams/PreambleArchitectureSVG.tsx`
+- **Git HEAD:** `main` @ `102e41a`
 
 ### [2026-11-29 03:11:48 (+05:30)] Add Bitcount Single, Patrick Hand, and Alata fonts (6 fonts total) (DONE)
 - **Details:** Added Google Fonts import in index.html, extended FontMode in constitution.ts, added [data-font] CSS variables in index.css, and added live font previews in ThemeSelector.tsx; verified npm run build.
@@ -543,10 +548,10 @@
 | `.gitignore` | 287 B | 26 | `3fcf3c8` (2026-11-14) |
 | `.oxlintrc.json` | 253 B | 9 | `3c486dd` (2026-11-13) |
 | `AGENTS.md` | 1.4 KB | 19 | `7da595c` (2026-11-18) |
-| `index.html` | 1.7 KB | 23 | `ea3d899` (2026-11-16) |
+| `index.html` | 1.7 KB | 23 | `102e41a` (2026-11-29) |
 | `package-lock.json` | 79.6 KB | 2432 | `14299dd` (2026-11-28) |
 | `package.json` | 904 B | 36 | `14299dd` (2026-11-28) |
-| `PROJECT_LOG.md` | 133.0 KB | 1281 | `b1c3ef9` (2026-11-28) |
+| `PROJECT_LOG.md` | 133.5 KB | 1286 | `102e41a` (2026-11-29) |
 | `README.md` | 10.3 KB | 128 | `fda46bc` (2026-11-28) |
 | `tsconfig.app.json` | 683 B | 27 | `3c486dd` (2026-11-13) |
 | `tsconfig.json` | 126 B | 8 | `3c486dd` (2026-11-13) |
@@ -628,7 +633,7 @@
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
 | `src/App.tsx` | 12.8 KB | 268 | `8db2378` (2026-11-28) |
-| `src/index.css` | 24.8 KB | 905 | `c7444b5` (2026-11-28) |
+| `src/index.css` | 24.8 KB | 905 | `102e41a` (2026-11-29) |
 | `src/main.tsx` | 570 B | 20 | `ea3d899` (2026-11-16) |
 
 ### `src/assets` (3 files)
@@ -649,7 +654,7 @@
 | `src/components/Common/ConstitutionalWatermark.tsx` | 7.2 KB | 152 | `f697564` (2026-11-26) |
 | `src/components/Common/DailyConstitutionalWorkout.tsx` | 25.7 KB | 535 | `dbf046c` (2026-11-27) |
 | `src/components/Common/DotMatrixPulse.tsx` | 8.4 KB | 259 | `c7444b5` (2026-11-28) |
-| `src/components/Common/EditorialMotionCards.tsx` | 17.0 KB | 463 | `dbf046c` (2026-11-27) |
+| `src/components/Common/EditorialMotionCards.tsx` | 17.1 KB | 463 | `dbf046c` (2026-11-27) |
 | `src/components/Common/GlobalDictionaryModal.tsx` | 21.8 KB | 474 | `8a3a645` (2026-11-26) |
 | `src/components/Common/MicroInteractions.tsx` | 14.3 KB | 404 | `4922dd0` (2026-11-28) |
 | `src/components/Common/PocketCheatsheetModal.tsx` | 10.8 KB | 224 | `d003041` (2026-11-20) |
@@ -665,7 +670,7 @@
 | `src/components/Layout/Header.tsx` | 7.9 KB | 145 | `8db2378` (2026-11-28) |
 | `src/components/Layout/HeaderFocusPopover.tsx` | 9.7 KB | 240 | `8db2378` (2026-11-28) |
 | `src/components/Layout/Sidebar.tsx` | 17.2 KB | 352 | `8a3a645` (2026-11-26) |
-| `src/components/Layout/ThemeSelector.tsx` | 13.6 KB | 327 | `8a3a645` (2026-11-26) |
+| `src/components/Layout/ThemeSelector.tsx` | 13.7 KB | 327 | `102e41a` (2026-11-29) |
 
 ### `src/components/VectorDiagrams` (28 files)
 
@@ -690,7 +695,7 @@
 | `src/components/VectorDiagrams/LocalSelfGovernmentSVG.tsx` | 14.9 KB | 275 | `c87eb51` (2026-11-27) |
 | `src/components/VectorDiagrams/MajoritiesThresholdSVG.tsx` | 11.3 KB | 248 | `c87eb51` (2026-11-27) |
 | `src/components/VectorDiagrams/ParliamentaryHouseProceduresSVG.tsx` | 17.4 KB | 269 | `c87eb51` (2026-11-27) |
-| `src/components/VectorDiagrams/PreambleArchitectureSVG.tsx` | 10.9 KB | 256 | `c87eb51` (2026-11-27) |
+| `src/components/VectorDiagrams/PreambleArchitectureSVG.tsx` | 11.0 KB | 256 | `c87eb51` (2026-11-27) |
 | `src/components/VectorDiagrams/PrecedentLineageSVG.tsx` | 58.0 KB | 1127 | `c87eb51` (2026-11-27) |
 | `src/components/VectorDiagrams/PresidentElectoralImpeachmentSVG.tsx` | 18.0 KB | 330 | `c87eb51` (2026-11-27) |
 | `src/components/VectorDiagrams/ReservationEvolutionSVG.tsx` | 13.5 KB | 233 | `c87eb51` (2026-11-27) |
@@ -1115,7 +1120,7 @@
 
 | File | Size | Lines | Last Commit |
 | :--- | ---: | ---: | :--- |
-| `src/types/constitution.ts` | 2.8 KB | 130 | `c4ae501` (2026-11-17) |
+| `src/types/constitution.ts` | 2.8 KB | 130 | `102e41a` (2026-11-29) |
 | `src/types/dictionary.ts` | 341 B | 11 | `650124e` (2026-11-14) |
 | `src/types/mainsQuestionTypes.ts` | 3.0 KB | 100 | `4594a72` (2026-11-22) |
 
@@ -1126,10 +1131,11 @@
 ## Complete Git Commit History
 
 <!-- AUTO:COMMITS:START -->
-> Complete git history (**152** commits, newest first).
+> Complete git history (**153** commits, newest first).
 
 | # | Date | Commit | Files | Summary |
 | ---: | :--- | :--- | ---: | :--- |
+| 153 | 2026-11-29 | `102e41a` | 5 | feat: add 6 dark/light mono themes and Bitcount Single, Patrick Hand, Alata fonts |
 | 152 | 2026-11-28 | `b1c3ef9` | 8 | chore: pre-deploy audit - zero out starter stats and remove orphaned files |
 | 151 | 2026-11-28 | `4922dd0` | 5 | feat: add 5 tactile UI micro-animations across Articles, Vault, and Mistakes |
 | 150 | 2026-11-28 | `8db2378` | 4 | feat: add hover HeaderFocusPopover and remove redundant corner widget |
